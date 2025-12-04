@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>1. ОБО МНЕ</h1>
+
+    <img src="Фото на резюме.jpg" width="250px"> <br>
+
+    <span>Привет! Меня зовут Денис, и я начинающий веб-разработчик. Я начал изучать HTML и уже создаю свои первые сайты</span>
+
+    <h2>Мое образование:</h2>
+
+    <table>
+        <tr>
+            <td><h4>Год</h4></td>
+            <td><h4>Учебное заведение</h4></td>
+            <td><h4>Специальность</h4></td>
+        </tr>
+        <tr>
+            <td>2001-2005</td>
+            <td>Суворовское училище</td>
+            <td>Военный университет Москва</td>
+        </tr>
+        <tr>
+            <td>2005-2010</td>
+            <td>Артист оркестра</td>
+            <td>Дирижер оркестра</td>
+        </tr>
+    </table>
+
+    <h2>Мот навыки:</h2>
+
+    <ul>
+        <li>HNML</li>
+        <li>CSS</li>
+        <li>Графический дизайн</li>
+        <li>Создание форм</li>
+    </ul>
+
+    <h2>Уровень владения:</h2>
+
+    <ol>
+        <li>HNML - начинающий</li>
+        <li>CSS - начинающий</li>
+        <li>Графический дизайн - продвинутый</li>
+        <li>JavaScript - планирую изучать</li>
+    </ol> 
+
+    <h2>Мои проекты:</h2>
+    <ol>
+        <li>Сайт-визитка</li>
+        <li>Работа с формами</li>
+        <li>Сайт пиццерии</li>
+    </ol> 
+
+    <h1>2. ПЕРЕХОД К ФАЙЛУ TASK1</h1>
+    <a href="task1.html">Перейти к task1</a>
+
+
+    <h1>МОИ ПРОЕКТЫ</h1>
+
+    <h2>Сайт-визитка:</h2>
+    <p>Мой первый сайт, созданный на курсах</p>
+    <a href="https://denisgolovatuk87-gif.github.io/praktika_1/" target="_blank">Посмотреть проект</a>
+    <h2>Сайт пиццерии</h2>
+    <p>Учебный проект с формой заказа</p>
+    <a href="https://denisgolovatuk87-gif.github.io/neobyazat_zadanie4_pizza_GolovatyukD/" target="_blank">Перейти к заказу</a>
+
+    <h2>Форма для обратной свзи:</h2>
+
+    <form action="#" method="post">
+
+        <label for="user_name">Ваше имя:</label> <br>
+        <input type="text" name="name" id="user_name" placeholder="Введите ваше имя"> <br>
+
+        <label for="user_mail">Ваша почта:</label> <br>
+        <input type="email" name="email" id="user_mail" placeholder="Введите вашу почту"> <br>
+
+        <label for="user_status">Текст сообщения:</label> <br>
+        <Select name="status" id="user_status">
+            <option value="One">Предложение о работе</option>
+            <option value="Two">Предложение об учебе</option>
+            <option value="Thr">Участие в проекте</option>
+            <option value="For">Предложение об оферте</option>
+            <option value="Fiv">Повышение квалификации</option> 
+        </Select> <br>
+
+        <label for="user_message">Сообщение:</label> <br>
+        <textarea name="message" id="user_message" rows="10" cols="60" placeholder="Напишите ваше сообщение..."></textarea> <br>
+
+        <label for="user_checkbox"></label>
+        <input type="checkbox" name="subscribe" id="user_checkbox" value="yes">Хочу получать новости о новых проектах <br>
+
+        <label for="user_choice">Срочность:</label> <br>
+        <input type="radio" name="choice" id="user_choice" value="Not_Urgent">Не срочно
+        <input type="radio" name="choice" id="user_choice" value="Urgent">Срочно <br>
+
+        <input type="submit" value="Отправить сообщение" class="submit">
+        <input type="button" value="Очистить форму">
+
+    </form>
+    
+</body>
+</html>

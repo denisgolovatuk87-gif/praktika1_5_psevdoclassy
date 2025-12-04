@@ -1,0 +1,36 @@
+img:hover{
+    filter: blur(2px);
+    transition: 1s;
+}
+
+li:first-child{
+    color: brown;
+    font-weight: 900;
+}
+
+li:last-child{
+    color: blue;
+    font-weight: 900;
+}
+
+a:link{
+    color: rgb(243, 121, 8);
+}
+
+a:visited{
+    color: rgb(226, 11, 144);
+}
+
+a:active{
+    color: black;
+    cursor: pointer;
+}
+
+.submit:hover{
+    width: 200px;
+    height: 75px;
+    background-color: rgb(111, 56, 163);
+    color: white;
+    transition: 1s;
+    border: 2px solid black;
+}
